@@ -4,10 +4,10 @@
 
 
 ## Key to Linked Iconography  
-:paperclip: **internal resource**     
-:link: **external website** `with specific page/line`  
-:baby_chick: **Twitter handle**   
-:blue_book: **print reference** `with specific page/line`  
-:camera: **image**    
-:headphones: **audio** *(may be followed with specific timestamp)*  
-:movie_camera: **video** *(may be followed with specific timestamp)*  
+:baby_chick: **Twitter handle**  
+:paperclip: **internal resource**  
+:camera: **image**      
+:link: **external website** `page/line reference`  
+:blue_book: **print reference** `page/line reference`  
+:headphones: **audio** `specific timestamp`   
+:movie_camera: **video** `specific timestamp`    
