@@ -5,9 +5,9 @@
 
 ## Key to Linked Iconography  
 :paperclip: **internal resource**     
-:link: **external website** *(may be followed with specific page/line)*  
+:link: **external website** `with specific page/line`  
 :baby_chick: **Twitter handle**   
-:blue_book: **print reference** *(may be followed with specific page/line)*  
+:blue_book: **print reference** `with specific page/line`  
 :camera: **image**    
 :headphones: **audio** *(may be followed with specific timestamp)*  
 :movie_camera: **video** *(may be followed with specific timestamp)*  
