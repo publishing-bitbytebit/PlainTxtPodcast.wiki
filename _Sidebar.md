@@ -3,11 +3,11 @@
   
 
 
-## Key to iconography  
-:paperclip: linked internal resource  
-:link: external website linked *(may be followed with specific page/line)*  
-:baby_chick: Twitter handle linked  
-:blue_book: print reference *(may be followed with specific page/line)*  
-:camera: image file linked  
-:headphones: audio file linked *(may be followed with specific timestamp)*  
-:movie_camera: video file linked *(may be followed with specific timestamp)*  
+## Key to Linked Iconography  
+:paperclip: **internal resource**     
+:link: **external website** *(may be followed with specific page/line)*  
+:baby_chick: **Twitter handle**   
+:blue_book: **print reference** *(may be followed with specific page/line)*  
+:camera: **image**    
+:headphones: **audio** *(may be followed with specific timestamp)*  
+:movie_camera: **video** *(may be followed with specific timestamp)*  
