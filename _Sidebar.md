@@ -1,5 +1,5 @@
 # Check out our...
-:fast_forward: **[Mission Stmt](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Mission-Statement)**  
+:fast_forward: **[Mission Statement](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Mission-Statement)**  
   
 
 
