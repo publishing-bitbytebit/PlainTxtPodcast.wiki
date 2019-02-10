@@ -7,7 +7,7 @@
 :baby_chick: **Twitter handle**  
 :paperclip: **internal resource**  
 :camera: **image**      
-:link: **external website** `page/line reference`  
-:blue_book: **print reference** `page/line reference`  
+:link: **external website** `page/line #`  
+:blue_book: **print reference** `page/line #`  
 :headphones: **audio** `specific timestamp`   
 :movie_camera: **video** `specific timestamp`    
