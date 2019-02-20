@@ -14,13 +14,13 @@ _**Ontology**_
 
 _**Pedagogy**_
 
-_**Community  > Social Media**_  
+_**Community  > Media**_  
 
 _**Process > Versions**_
   
 _**Errors**_
 
-_**Standards > Schematization**_
+_**Standards**_
 
 _**Ethics**_
 
@@ -30,5 +30,35 @@ _**Language > Communication**_
   
 _**Humanist > Humanize**_
   
-Consider if your reactions to the above change if the word "digital" is placed before it. Can we|you identify digital projects that meet y{our *community's (reactional) considerations/definitions/expectations*?  What does it mean to know human{ities|ity|s? And are y{our *considerations/definitions/expectations* when **DOING|BEING** {a} **`digital`** human{ities|ity|s different? Why might that be necessary? but most importantly what can we do for|with our fellow human{ities|ity|s knowing y{our many *considerations/definitions/expectations*?   
+Consider if your reactions to the above change if the word "digital" is placed with each word/wordset. Can we|you identify digital projects that meet y{our *community's (reactional) considerations/definitions/expectations*?  What does it mean to know human{ities|ity|s? And are y{our *considerations/definitions/expectations* when **DOING|BEING** {a} **`digital`** human{ities|ity|s different? Why might that be necessary? but most importantly what can we do for|with our fellow human{ities|ity|s knowing y{our many *considerations/definitions/expectations*?   
+  
+_**`digital` Access{ibility**_
+
+_**`digital` Sustainability**_
+
+_**`digital` Diversity**_
+
+_**`digital` Feminist > Feminize**_
+
+_**`digital` Trans**_
+
+_**`digital` Ontology**_
+
+_**`digital` Pedagogy**_
+
+_**`digital` Community  > Social Media**_  
+
+_**`digital` Process > Versions**_
+  
+_**`digital` Errors**_
+
+_**`digital` Standards > Schematization**_
+
+_**`digital` Ethics**_
+
+_**`digital` License > Agreements**_  
+
+_**`digital` Language > Communication**_   
+  
+_**`digital` Humanist > Humanize**_
 
