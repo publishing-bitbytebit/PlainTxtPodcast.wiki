@@ -14,7 +14,7 @@ _**Ontology**_
 
 _**Pedagogy**_
 
-_**Community**_
+_**Community  > Social Media**_  
 
 _**Process > Versions**_
   
@@ -24,5 +24,10 @@ _**Standards > Schematization**_
 
 _**Ethics**_
 
-_**License > Agreements**_
+_**License > Agreements**_  
+
+_**Language > Communication**_   
+  
+  
+Consider if your reactions to the above change if the word "digital" is placed before it. Can we|you identify digital projects that meet y{our *community's (reactional) considerations/definitions/expectations*?  What does it mean to know human{ities|ity|s? And do our *considerations/definitions/expectations* when **DOING `digital`** human{ities|ity|s change? How? Why? but most importantly what can we do for|with our fellow human{ities|ity|s?   
 
