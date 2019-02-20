@@ -1,4 +1,4 @@
-As Digital Humanists and humans who have a variety of digital skills, give us your reactions / opinions on the following word prompts. We will be grabbing audio recordings from 12-2 at the CTSDH in room 318; however, we welcome responses in any form of digital communication (particularly embeddable on this, or any, GitHub wiki page) by _**March 8th**_. In advance, **_thank you_** for your inspirational information. 
+As Digital Humanists and humans who have a variety of digital skills, give us your reactions / opinions on the following word prompts. We will be grabbing audio recordings from noon-two on 2/20 at the CTSDH in room 318; however, we welcome responses in any form of digital communication (particularly embeddable on this, or any, GitHub wiki page) by _**March 8th**_. In advance, **_thank you_** for your inspirational information. 
 
 _**Access{ibility**_
 
