@@ -6,7 +6,7 @@ _**Sustainability**_
 
 _**Diversity**_
 
-_**Feminist**_
+_**Feminist > Feminize**_
 
 _**Trans**_
 
@@ -28,6 +28,7 @@ _**License > Agreements**_
 
 _**Language > Communication**_   
   
+_**Humanist > Humanize**_
   
 Consider if your reactions to the above change if the word "digital" is placed before it. Can we|you identify digital projects that meet y{our *community's (reactional) considerations/definitions/expectations*?  What does it mean to know human{ities|ity|s? And are y{our *considerations/definitions/expectations* when **DOING|BEING** {a} **`digital`** human{ities|ity|s different? Why might that be necessary? but most importantly what can we do for|with our fellow human{ities|ity|s knowing y{our many *considerations/definitions/expectations*?   
 
