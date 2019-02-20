@@ -6,23 +6,23 @@ _**Sustainability**_
 
 _**Diversity**_
 
-_**Feminist  **_
+_**Feminist**_
 
-_**Trans **_
+_**Trans**_
 
-_**Ontology **_
+_**Ontology**_
 
-_**Pedagogy **_
+_**Pedagogy**_
 
 _**Community**_
 
-_**Process > Versions  **_
+_**Process > Versions**_
   
-_**Errors  **_
+_**Errors**_
 
-_**Standards > Schematization **_
+_**Standards > Schematization**_
 
-_**Ethics **_
+_**Ethics**_
 
 _**License > Agreements**_
 
