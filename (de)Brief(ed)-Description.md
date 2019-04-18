@@ -1,1 +1,16 @@
-_Digital Humanities remains unanimously re-definable— existing in the margins but also the intersections of technology and humanity. Drawing from DH-community conversations, the plain.txt podcast presents a poetic summation of the ever-shifting topics and debates digital humanists face. Join host Rebecca Parker, on the last Friday of every month, as she scrapes the #DH social-sphere and pairs the findings of the field with her spoken-word poetry in yet another attempt to discover what it means to "DO" Digital Humanities._
+Digital Humanities remains [_unanimously re-definable_ :link: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
+existing _at the intersections **AND** in the margins_ of _technology **AND** humanity_.  
+  
+Drawing from 💻 digital and non-digital 👋🤓 _**community conversations**_ 💬,   
+the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting    
+topics and debates : digital `human{s][ists` consider. 💻📚  
+
+~By creating and existing in many mediums, those behind the podcast's production  
+hope the episodes' content provides an equal contribution to the field  
+as the accessibility-focused development and design of the website and plethora of connected digital presences.~ 
+  
+Join host Rebecca Parker _([:octocat: @RJP43](https://github.com/RJP43) | [:baby_chick: @bcpkr396](https://twitter.com/bcpkr396))_ ,  
+a graduating [Textual Studies and Digital Humanities MA :link:](https://www.luc.edu/ctsdh/academics/maindigitalhumanities/),  
+ in a monthly scraping of the `#DH` / `Digital Humanities` social-spheres   
+as she pairs the findings of the field with her spoken-word poetry in   
+yet another attempt to discover what it means to _**"DO" [Digital Humanities :link:](https://en.wikipedia.org/wiki/Digital_humanities)**_ .
