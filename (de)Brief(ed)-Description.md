@@ -1,4 +1,4 @@
-Digital Humanities remains [_unanimously re-definable_ :link: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
+Digital Humanities remains [_unanimously re-definable_ 📎 `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
 existing _at the intersections **AND** in the margins_ of _technology **AND** humanity_.  
   
 Drawing from 💻 digital and non-digital 👋🤓 _**community conversations**_ 💬,   
