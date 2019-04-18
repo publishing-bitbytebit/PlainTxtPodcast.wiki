@@ -8,6 +8,7 @@
 :headphones: **audio** `specific timestamp`   
 :movie_camera: **video** `specific timestamp` 
       
+_All other icons are purely for visual pleasure & are not linked._
 ***  
   
 :fast_forward: **[`(de)Brief(ed)` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)**  
