@@ -9,5 +9,5 @@
       
 ***  
   
-:fast_forward: **[`(de)Brief(ed) Description`](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)**  
+:fast_forward: **[`(de)Brief(ed)` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)**  
    
