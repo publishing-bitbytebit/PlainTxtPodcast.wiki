@@ -3,7 +3,7 @@ existing _at the intersections **AND** in the margins_ of _technology **AND** hu
   
 Drawing from 💻 digital and non-digital 👋🤓 _**community conversations**_ 💬,   
 the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting    
-topics and debates : digital `human{s][ists` consider. 💻📚  
+topics and debates digital `human{s][ists` consider. 💻📚  
 
 ~By creating and existing in many mediums, those behind the podcast's production  
 hope the episodes' content provides an equal contribution to the field  
@@ -12,5 +12,5 @@ as the accessibility-focused development and design of the website and plethora 
 Join host Rebecca Parker _([@RJP43:octocat:](https://github.com/RJP43) | [@bcpkr396:baby_chick:](https://twitter.com/bcpkr396))_ ,  
 a graduating [Textual Studies and Digital Humanities MA :link:](https://www.luc.edu/ctsdh/academics/maindigitalhumanities/),  
  in a monthly scraping of the `#DH` / `Digital Humanities` social-spheres   
-as she pairs the findings of the field with her spoken-word poetry in   
+as she pairs the findings of the field with her spoken-word poetry and personal anecdotes in   
 yet another attempt to discover what it means to _**"DO" [Digital Humanities :link:](https://en.wikipedia.org/wiki/Digital_humanities)**_ .
