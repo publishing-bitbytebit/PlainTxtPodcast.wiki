@@ -11,5 +11,5 @@
       
 ***  
   
-:fast_forward: **[Mission Statement](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Mission-Statement)**  
+:fast_forward: **[Podcast Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/)**  
    
