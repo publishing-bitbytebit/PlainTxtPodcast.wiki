@@ -9,7 +9,7 @@ topics and debates : digital `human{s][ists` consider. 💻📚
 hope the episodes' content provides an equal contribution to the field  
 as the accessibility-focused development and design of the website and plethora of connected digital presences.~ 
   
-Join host Rebecca Parker _([:octocat: @RJP43](https://github.com/RJP43) | [:baby_chick: @bcpkr396](https://twitter.com/bcpkr396))_ ,  
+Join host Rebecca Parker _([@RJP43:octocat:](https://github.com/RJP43) | [@bcpkr396:baby_chick:](https://twitter.com/bcpkr396))_ ,  
 a graduating [Textual Studies and Digital Humanities MA :link:](https://www.luc.edu/ctsdh/academics/maindigitalhumanities/),  
  in a monthly scraping of the `#DH` / `Digital Humanities` social-spheres   
 as she pairs the findings of the field with her spoken-word poetry in   
