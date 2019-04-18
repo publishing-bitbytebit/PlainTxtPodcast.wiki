@@ -1,5 +1,3 @@
-
-
 ## Link Iconography  
 :baby_chick: **Twitter handle**  
 :paperclip: **internal resource**  
@@ -11,5 +9,5 @@
       
 ***  
   
-:fast_forward: **[Podcast Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/)**  
+:fast_forward: **[`(de)Brief(ed) Description`](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)**  
    
