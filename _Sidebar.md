@@ -14,4 +14,4 @@ _All other icons are for pure visual pleasure & are not linked._
 ***  
   
 :fast_forward: **[`(de)Brief(ed)` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)** 
-:fast_forward: **[Our Pro{c|gr}ess](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Our-Pro%7Bc%7Cgr%7Dess)** 
+:fast_forward: **[Our 'Pro{c|gr}ess'](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Our-Pro%7Bc%7Cgr%7Dess)** 
