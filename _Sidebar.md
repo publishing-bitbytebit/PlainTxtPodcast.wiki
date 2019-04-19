@@ -1,15 +1,15 @@
 ## Link Iconography  
 :octocat: **GitHub handle**  
 :baby_chick: **Twitter handle**  
-:paperclip: **internal resource**  
-:camera: **image**      
-:link: **external ref** `page/line #`  
-:blue_book: **print ref** `page/line #`  
-:headphones: **audio** `specific timestamp`   
-:movie_camera: **video** `specific timestamp` 
+:paperclip: **internal link**    
+:link: **external link**    
+:camera: **image**    
+:blue_book: **print ref**   
+:headphones: **audio**     
+:movie_camera: **video**   
       
-_All other icons are purely for visual pleasure & are not linked._
+_If applicable, `page/line number` and `specific timestamp` will come after a link and are used to indicate more info. from the linked source._
+_All other icons are for pure visual pleasure & are not linked._
 ***  
   
 :fast_forward: **[`(de)Brief(ed)` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)**  
-   
