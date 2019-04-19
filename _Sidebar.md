@@ -8,8 +8,10 @@
 :headphones: **audio**     
 :movie_camera: **video**   
       
-_If applicable, `page/line numbers` and `specific timestamps` will come (grayed out) after a link and are used to indicate more info. from the linked source._
-_All other icons are for pure visual pleasure & are not linked._
+_If applicable, `page/line numbers` and `specific timestamps` will come `(grayed out)` after a link and are used to indicate more info. regarding the linked source._
+_All other icons are for pure visual pleasure & are not linked._  
+
 ***  
   
-:fast_forward: **[`(de)Brief(ed)` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)**  
+:fast_forward: **[`(de)Brief(ed)` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description/)** 
+:fast_forward: **[Our Pro{c|gr}ess](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Our-Pro%7Bc%7Cgr%7Dess)** 
