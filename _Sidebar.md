@@ -15,4 +15,4 @@ _All other icons are for pure visual pleasure & are not linked._
 ## Project Travel Guide    
 :fast_forward: **[`[de}Brief{ed]` Description](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/%5Bde%7DBrief%7Bed%5D-Description)** 
 :fast_forward: **[Our `Pro{c|gr}ess`](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Our-Pro%7Bc%7Cgr%7Dess)**  
-:face_forward: **Podcast [Episodes](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Episodes)**  
+:fact_forward: **Podcast [Episodes](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Episodes)**  
