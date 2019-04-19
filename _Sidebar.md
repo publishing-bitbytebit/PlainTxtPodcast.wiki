@@ -3,7 +3,7 @@
 :baby_chick: **Twitter handle**  
 :paperclip: **internal link**    
 :link: **external link**  
-:blue_book: **print ref**    
+:blue_book: **print resource**    
 :camera: **image**      
 :headphones: **audio**     
 :movie_camera: **video**   
