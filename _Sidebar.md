@@ -8,7 +8,7 @@
 :headphones: **audio**     
 :movie_camera: **video**   
       
-_If applicable, `page/line number` and `specific timestamp` will come after a link and are used to indicate more info. from the linked source._
+_If applicable, `page/line numbers` and `specific timestamps` will come (grayed out) after a link and are used to indicate more info. from the linked source._
 _All other icons are for pure visual pleasure & are not linked._
 ***  
   
