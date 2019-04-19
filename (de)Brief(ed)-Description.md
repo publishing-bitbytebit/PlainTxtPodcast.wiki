@@ -11,6 +11,6 @@ as the accessibility-focused development and design of the website and plethora 
   
 Join host Rebecca Parker _([@RJP43:octocat:](https://github.com/RJP43) | [@bcpkr396:baby_chick:](https://twitter.com/bcpkr396))_ ,  
 a graduating [Textual Studies and Digital Humanities MA :link:](https://www.luc.edu/ctsdh/academics/maindigitalhumanities/),  
- in a monthly scraping of the `#DH` / `Digital Humanities` social-spheres   
+in a monthly scraping of the `#DH` / `#DigitalHumanities` / `#Digital` social-spheres   
 as she pairs the findings of the field with her spoken-word poetry and personal anecdotes in   
 yet another attempt to discover what it means to _**"DO" [Digital Humanities :link:](https://en.wikipedia.org/wiki/Digital_humanities)**_ .
