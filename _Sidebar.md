@@ -2,9 +2,9 @@
 :octocat: **GitHub handle**  
 :baby_chick: **Twitter handle**  
 :paperclip: **internal link**    
-:link: **external link**    
-:camera: **image**    
-:blue_book: **print ref**   
+:link: **external link**  
+:blue_book: **print ref**    
+:camera: **image**      
 :headphones: **audio**     
 :movie_camera: **video**   
       
