@@ -1,4 +1,4 @@
-**Please see our [`[de}Brief{ed] Description`:paperclip:](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/(de)Brief(ed)-Description) for more info. on the podcast and the project!   
+**Please see our [`[de}Brief{ed] Description`:paperclip:](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/%5Bde%7DBrief%7Bed%5D-Description) for more info. on the podcast and the project!   
 A guide to reading this repository's files and WIKI can be found on [`Our Pro{c|gr}ess`:paperclip:](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Our-Pro%7Bc%7Cgr%7Dess) page.**   
 **You can subscribe to the podcast via [soundcloud:paperclip:](https://soundcloud.com/publishing-bitbytebit) and/or [youTube:paperclip:](https://www.youtube.com/channel/UCTdFrshchl-bJEaBov6px-g?disable_polymer=true) and listen there or at  
 http://plaintxtpodcast.com :paperclip:.**  
