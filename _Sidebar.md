@@ -1,6 +1,6 @@
 ## Link Iconography  
-:octocat: **GitHub handle**  
-:baby_chick: **Twitter handle**  
+:octocat: **GitHub handle/reference**  
+:baby_chick: **Twitter handle/reference**  
 :paperclip: **internal link**    
 :link: **external link**  
 :blue_book: **print resource**    
