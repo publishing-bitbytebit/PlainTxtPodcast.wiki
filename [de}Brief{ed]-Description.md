@@ -1,11 +1,11 @@
-`(L1:)`Digital Humanities remains [_unanimously re-definable_ :paperclip: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
+`(L1:)`**Digital Humanities** remains [_unanimously re-definable_ :paperclip: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
 `(L2:)`existing _at the intersections **AND** in the margins_ of _technology **AND** humanity_.  
   
 `(L1:)`Drawing from :desktop_computer: digital **AND** non-digital :wave:🤓 _**community conversations**_ 💬,   
 `(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting 💻📚:computer::books:     
 `(L3:)`topics **AND** debates digital `human{s][ists` face `⚆_⚆◉_◉ಠ_ಠ`[:link:](https://textfac.es/).  
   
-`(L1:)`
+`(L1:)`  
 `(L2:)`  
 `(L3:)`  
 `(L4:)`  
@@ -15,3 +15,5 @@
 `(L3:)`in a monthly collection of her `#DH` **/** `#DigitalHumanities` **/** `#Digital` social-spheres   
 `(L4:)`as she pairs the findings of the field with her anecdotal, spoken-word poetry.    
 `(L5:)`Yes, [another attempt :link:](https://whatisdigitalhumanities.com/) at discovering what it means to _**"DO" [Digital Humanities :link:](https://en.wikipedia.org/wiki/Digital_humanities)**_!
+  
+![Popular MEME GIF of DJ Khaled pointing to the camera and saying "Another One"; image doubles in each frame going from 1 DJ Khaled to 8 DJ Khaleds](https://media.giphy.com/media/xThuWcZzGnonnG3ayQ/giphy.gif)
