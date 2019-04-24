@@ -16,17 +16,3 @@ _coming soon_
 _coming soon_  
 ### On YouTube: [:movie_camera:]()    
 _coming soon_    
-     
-# TBD  
-[de}Brief{ed] Description:    
-Episode Art: [:camera:]()   
-On soundcloud: [:headphones:]()  
-On YouTube: [:movie_camera:]()  
-Tweet: [`TBD` `#PlainTxtPodcast`:baby_chick:]()  
-  
-# TBD 
-[de}Brief{ed] Description:    
-Episode Art: [:camera:]()  
-On soundcloud: [:headphones:]()  
-On YouTube: [:movie_camera:]()    
-Tweet: [`TBD` `#PlainTxtPodcast`:baby_chick:]()  
