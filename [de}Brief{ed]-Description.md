@@ -17,5 +17,4 @@
 `(L5:)`Yes, [another attempt :link:](https://whatisdigitalhumanities.com/) at discovering what it means to _**"DO" [Digital Humanities :link:](https://en.wikipedia.org/wiki/Digital_humanities)**_!
   
 ![Popular MEME GIF of DJ Khaled pointing to the camera and saying "Another One"; image doubles in each frame going from 1 DJ Khaled to 8 DJ Khaleds](https://media.giphy.com/media/xThuWcZzGnonnG3ayQ/source.gif)  
-> **GIF Cap|Cita}tion:** Short clip of the popular meme featuring DJ Khaled pointing to the camera and saying "Another One" made available courtesy of [GIPHY:link:](https://gph.is/1PpnLYa). Original GIF sourced from ["Wise Words with DJ Khaled":movie_camera:](https://www.youtube.com/watch?v=_5HMcE06__U)  
-published on 26 Nov 2015 by Music Choice on YouTube.  
+> **GIF Cap|Cita}tion:** Short clip of the popular meme featuring DJ Khaled pointing to the camera and saying "Another One" made available courtesy of [GIPHY:link:](https://gph.is/1PpnLYa). Original GIF sourced from ["Wise Words with DJ Khaled":movie_camera:](https://www.youtube.com/watch?v=_5HMcE06__U) published on 26 Nov 2015 by Music Choice on YouTube.  
