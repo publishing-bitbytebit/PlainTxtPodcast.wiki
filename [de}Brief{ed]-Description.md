@@ -3,7 +3,7 @@
   
 `(L1:)`Drawing from :desktop_computer: digital and non-digital 👋🤓 _**community conversations**_ 💬,   
 `(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting 💻📚     
-`(L3:)`topics and debates digital `human{s][ists` face. [`( ͡°( ͡° ͜ʖ( ͡° ͜ʖ ͡°)ʖ ͡°) ͡°)`:link:](https://textfac.es/).  
+`(L3:)`topics and debates digital `human{s][ists` face. [`ಠ_ಠ`:link:](https://textfac.es/).  
   
 `(L1:)`  
 `(L2:)`  
