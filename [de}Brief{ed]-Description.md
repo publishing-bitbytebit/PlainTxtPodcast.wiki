@@ -5,10 +5,10 @@
 `(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting 💻📚:computer::books:     
 `(L3:)`topics **AND** debates digital `human{s][ists` face `⚆_⚆◉_◉ಠ_ಠ`[:link:](https://textfac.es/).  
   
-~`(L1:)`  The multitude of metaphoric medi{a|ums creates space for the shifting characters in the language we try to capture ; creating tangible abstractness embodied by the characters
+`(L1:)`  
 `(L2:)`  
 `(L3:)`  
-`(L4:)`~  
+`(L4:)`   
   
 `(L1:)`Join host Rebecca Parker _([@RJP43:octocat:](https://github.com/RJP43) | [@bcpkr396:baby_chick:](https://twitter.com/bcpkr396))_ ,  
 `(L2:)`a graduating [Textual Studies and Digital Humanities MA :link:](https://www.luc.edu/ctsdh/academics/maindigitalhumanities/),  
