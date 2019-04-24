@@ -1,4 +1,4 @@
-# Episode 1: _[Coming to `term{ ][s][ination]`]()_   
+# Episode 1: _[Coming to `term{ ][s][ination]`](http://plaintxtpodcast.com/2019/05/01/001-ComingToTerm.html)_   
 _**Tweet:** [`#Terminal` `#PlainTxtPodcast`:baby_chick:](https://twitter.com/search?vertical=default&q=%23Terminal%20%23PlainTxtPodcast&src=typd)_     
   
 ## "coming to term"       
