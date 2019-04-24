@@ -6,9 +6,9 @@
 `(L3:)`topics AND debates digital `human{s][ists` face `⚆_⚆◉_◉ಠ_ಠ`[:link:](https://textfac.es/).  
   
 `(L1:)`Concerned with accessibility:wheelchair: and engagement💍😆 from design to development,    
-`(L2:)`the podcast fosters a multi-modal `exper{ience][iment`.  
-`(L3:)`By pairing transparent documentation📄 with attributal collaboration💟    
-`(L4:)`plain.txt delivers a **digital humanitarian approach** to podcasting.:studio_microphone:     
+`(L2:)`the podcast fosters a multi-modal `exper{ience][iment`  
+`(L3:)`by pairing transparent documentation📄 with attributal collaboration.💟    
+`(L4:)``plain.txt` delivers a **digital humanitarian approach** to podcasting.:studio_microphone:     
   
 `(L1:)`Join host Rebecca Parker _([@RJP43:octocat:](https://github.com/RJP43) | [@bcpkr396:baby_chick:](https://twitter.com/bcpkr396))_ ,  
 `(L2:)`a graduating [Textual Studies and Digital Humanities MA :link:](https://www.luc.edu/ctsdh/academics/maindigitalhumanities/),  
