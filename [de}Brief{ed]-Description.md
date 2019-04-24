@@ -1,9 +1,9 @@
 `(L1:)`**_Digital Humanities_** remains [_unanimously re-definable_ :paperclip: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
-`(L2:)`existing _at the intersections **AND** in the margins_ of _technology **AND** humanity_.  
+`(L2:)`existing _at the intersections AND in the margins_ of _technology AND humanity_.  
   
-`(L1:)`Drawing from :desktop_computer: digital **AND** non-digital :wave:🤓 _**community conversations**_ 💬,   
+`(L1:)`Drawing from :desktop_computer: digital AND non-digital :wave:🤓 _**community conversations**_ 💬,   
 `(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting 💻📚:computer::books:     
-`(L3:)`topics **AND** debates digital `human{s][ists` face `⚆_⚆◉_◉ಠ_ಠ`[:link:](https://textfac.es/).  
+`(L3:)`topics AND debates digital `human{s][ists` face `⚆_⚆◉_◉ಠ_ಠ`[:link:](https://textfac.es/).  
   
 `(L1:)`Concerned with accessibility:wheelchair: and engagement💍😆 from design to development,    
 `(L2:)`the podcast fosters a multi-modal exper{ience][iment.  
