@@ -1,9 +1,9 @@
 `(L1:)`Digital Humanities remains [_unanimously re-definable_ :paperclip: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
 `(L2:)`existing _at the intersections **AND** in the margins_ of _technology **AND** humanity_.  
   
-`(L1:)`Drawing from 💻 digital and non-digital 👋🤓 _**community conversations**_ 💬,   
-`(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting    
-`(L3:)`topics and debates digital `human{s][ists` consider. 💻📚  
+`(L1:)`Drawing from :desktop_computer: digital and non-digital 👋🤓 _**community conversations**_ 💬,   
+`(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting 💻📚     
+`(L3:)`topics and debates digital `human{s][ists` face. [`(ღ˘⌣˘ღ)`:link:](https://textfac.es/).  
   
 `(L1:)`  
 `(L2:)`  
