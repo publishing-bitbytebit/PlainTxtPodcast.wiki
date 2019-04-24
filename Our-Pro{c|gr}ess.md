@@ -1,3 +1,5 @@
+_Work in Process_
+
 # Linguistic Diversion  
 The word-stemming employed throughout the podcast's texts utilizes characters that have a different purpose in GitHub's Markdown language. When processed, these special characters produce a particular styling within the interface. In order to escape these characters' intended styles we are using [GitHub's quoting code feature](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#quoting-code) to retain the literal characters. Linguistically morphed words will appear `grayed out`.   
   
