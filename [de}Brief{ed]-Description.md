@@ -1,5 +1,5 @@
 `(L1:)`**_Digital Humanities_** remains [_unanimously re-definable_ :paperclip: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
-`(L2:)`existing _at the intersections AND in the margins_ of _technology AND humanity_.  
+`(L2:)`existing at the _intersections_ AND in _the margins_ of _technology_ AND _humanity_.  
   
 `(L1:)`Drawing from :desktop_computer: digital AND non-digital :wave:🤓 _**community conversations**_ 💬,   
 `(L2:)`the [plain.txt podcast](http://plaintxtpodcast.com/) presents a poetic summation of the ever-shifting 💻📚:computer::books:     
