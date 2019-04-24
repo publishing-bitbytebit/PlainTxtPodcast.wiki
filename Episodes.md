@@ -1,14 +1,15 @@
 # Episode 1: _[Coming to `term{ ][s][ination]`]()_   
 **[de}Brief{ed] Description:**  
 _Join host Rebecca Parker as she poetically reflects and analyzes the following three themes:_   
-1. "coming to term"   
-⏩reflections following important life milestones (i.e. graduation, pregnancy, trauma)⏪       
+
+**"coming to term"**       
+⏩reflections following important life milestones (i.e. graduation, pregnancy, trauma)       
   
-2. "coming to terms"  
-⏩responses to the recent, polarized conversations surrounding [computational literary studies:baby_chick:](https://twitter.com/search?q=computational%20literary%20studies&src=typd)⏪    
+**"coming to terms"**  
+⏩responses to the recent, polarized conversations surrounding [computational literary studies:baby_chick:](https://twitter.com/search?q=computational%20literary%20studies&src=typd)    
   
-3. "coming to termination"  
-⏩realizations of what is lost and gained following the death of [Google+:link:](https://plus.google.com/103123036409380748867)⏪         
+**"coming to termination"**   
+⏩realizations of what is lost and gained following the death of [Google+:link:](https://plus.google.com/103123036409380748867)         
    
 Episode Art: [:camera:]()   
   
