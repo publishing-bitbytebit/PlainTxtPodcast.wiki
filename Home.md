@@ -1,4 +1,4 @@
-**Please see our [`[de}Brief{ed] Description`:paperclip:](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/%5Bde%7DBrief%7Bed%5D-Description) for more info. on the podcast and the project!**   Compare this to the [print, brief description given in the invite to Rebecca's LUC MA defense.](https://mailchi.mp/5b9b2a242203/lunchtime-lecturethe-sesquicentennial-scholars-preparing-for-383597?e=2f0766ef92)
+**Please see our [`[de}Brief{ed] Description`:paperclip:](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/%5Bde%7DBrief%7Bed%5D-Description) for more info. on the podcast and the project!**   
   
 **A guide to reading this repository's files and WIKI can be found on [`Our Pro{c|gr}ess`:paperclip:](https://github.com/publishing-bitbytebit/PlainTxtPodcast/wiki/Our-Pro%7Bc%7Cgr%7Dess) page.**   
   
