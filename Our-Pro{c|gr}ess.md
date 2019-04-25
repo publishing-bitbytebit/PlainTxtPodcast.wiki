@@ -5,7 +5,7 @@ The word-stemming employed throughout the podcast's texts utilizes characters th
   
 `{` - _The **left curly brace** indicates the branching from a word-group's set of shared characters to each particular word's unique characters (e.g. `ba{t][g` because bat and bag both share `ba`)._   
     
-`}` - _The **right curly brace** indicates the branching from a particular word's unique characters to the shared characters of all the words in the word-group (e.g. `c|b}at` because cat and bat both share `at`)_  
+`}` - _The **right curly brace** indicates the branching from a particular words' unique characters to the shared characters of all the words in the word-group (e.g. `c|b}at` because cat and bat both share `at`)_  
   
   
 `|` - _The **pipe** separates character sets and whole words indicating either or any of the listed words could be used/spoken strengthening a shared point/idea._    
