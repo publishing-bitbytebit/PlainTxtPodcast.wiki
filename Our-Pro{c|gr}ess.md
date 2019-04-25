@@ -10,6 +10,6 @@ The word-stemming employed throughout the podcast's texts utilizes characters th
   
 `|` - _The **pipe** separates character sets and whole words indicating either or any of the listed words could be used/spoken strengthening a shared point/idea._    
   
-`][` - _The pair of **back-to-back square brackets** separate character sets and whole words to indicate a subtle differences between the words with the emphasis pending on the particular word used/spoken first in the sequence._  
+`][` - _The pair of **back-to-back square brackets** separate character sets and whole words to indicate subtle differences between the words with the emphasis pending on the particular word used/spoken first in the sequence._  
      
 `()` - _Characters and words offset in **parentheses** have two purposes. One purpose is to correct the syntax of words preceding and following stemmed word-groups. The second purpose is to include characters/words that will be disregarded when spoken but add a juxtaposing viewpoint by their textual inclusion._     
