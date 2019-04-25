@@ -1,3 +1,5 @@
+`(L1:)` :peace_symbol: Welcome fellow humans traversing cyberspace! 👩‍🚀🌐   
+
 `(L1:)`**_Digital Humanities_** remains [_unanimously re-definable_ :paperclip: `line 10`](https://github.com/publishing-bitbytebit/MUDDLE/wiki/Why-MUDDLE%3F)—  
 `(L2:)`existing at the _intersections_ AND in _the margins_ of _technology_ AND _humanity_.  
   
